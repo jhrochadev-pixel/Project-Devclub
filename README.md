@@ -8,4 +8,5 @@
           <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white"/>
       </p>
 
-<img src="https://github.com/jhonattanrocha/easy-shopping/blob/master/img/Captura%20de%20Tela%20(3).png?raw=true"/>
+<img src="https://github.com/jhonattanrocha/easy-shopping/blob/master/img/mod%20notbook.png?raw=true"/>
+<img src=""/>
